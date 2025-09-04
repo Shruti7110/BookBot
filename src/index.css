@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 350 20% 98%;
+    --foreground: 350 50% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 350 50% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 350 50% 8%;
+
+    --primary: 30 80% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 350 15% 95%;
+    --secondary-foreground: 350 50% 15%;
+
+    --muted: 350 10% 96%;
+    --muted-foreground: 350 20% 45%;
+
+    --accent: 45 90% 60%;
+    --accent-foreground: 350 50% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 350 15% 90%;
+    --input: 350 15% 92%;
+    --ring: 30 80% 50%;
+
+    --book-primary: 30 80% 50%;
+    --book-secondary: 45 90% 60%;
+    --book-warm: 25 85% 95%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 350 40% 8%;
+    --foreground: 350 15% 95%;
+
+    --card: 350 35% 10%;
+    --card-foreground: 350 15% 95%;
+
+    --popover: 350 35% 10%;
+    --popover-foreground: 350 15% 95%;
+
+    --primary: 30 80% 55%;
+    --primary-foreground: 350 40% 8%;
+
+    --secondary: 350 25% 15%;
+    --secondary-foreground: 350 15% 90%;
+
+    --muted: 350 25% 15%;
+    --muted-foreground: 350 15% 65%;
+
+    --accent: 45 85% 55%;
+    --accent-foreground: 350 40% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 350 25% 20%;
+    --input: 350 25% 18%;
+    --ring: 30 80% 55%;
+
+    --book-primary: 30 80% 55%;
+    --book-secondary: 45 85% 55%;
+    --book-warm: 25 50% 12%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
